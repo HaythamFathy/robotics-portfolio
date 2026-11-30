@@ -10,11 +10,12 @@ Computer Vision, and Robotics AI.
 - Python and C++
 
 ## Projects
-Projects will be added as they are developed and tested.
+- **[diffbot_slam_sim](src/diffbot_slam_sim/)** — Custom differential-drive robot simulation in Gazebo Harmonic & ROS 2 Jazzy with 360° 2D LiDAR, real-time SLAM (`slam_toolbox`), and autonomous navigation (`Nav2`).
+- **[erebus_webots_rescue](src/erebus_webots_rescue/)** — Autonomous RoboCupJunior Erebus rescue maze robot in Webots R2025a featuring 360° LiDAR occupancy mapping, dual side 64×64 RGB cameras (Victim & 5-ring CognitiveTarget vision + 3D Fake rejection), and a front downward colour sensor for black-hole avoidance.
 
 ## Development Environment
 - Ubuntu 24.04 LTS
 - ROS 2 Jazzy
 - C++17
-- Python 3
-- Gazebo
+- Python 3 (OpenCV, NumPy)
+- Gazebo Harmonic & Webots R2025a

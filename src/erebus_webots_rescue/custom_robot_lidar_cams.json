@@ -1,0 +1,106 @@
+{
+  "wheel1": {
+    "name": "Wheel",
+    "dictName": "wheel1",
+    "customName": "wheel1",
+    "x": -260,
+    "y": 15,
+    "z": 0,
+    "rx": 0.0,
+    "ry": 1.0,
+    "rz": 0.0,
+    "a": -1.570796
+  },
+  "wheel2": {
+    "name": "Wheel",
+    "dictName": "wheel2",
+    "customName": "wheel2",
+    "x": 260,
+    "y": 15,
+    "z": 0,
+    "rx": 0.0,
+    "ry": 1.0,
+    "rz": 0.0,
+    "a": -1.570796
+  },
+  "lidar": {
+    "name": "Lidar",
+    "dictName": "lidar",
+    "customName": "lidar",
+    "x": 0,
+    "y": 275,
+    "z": 0,
+    "rx": -0.57735,
+    "ry": -0.57735,
+    "rz": -0.57735,
+    "a": 2.094395
+  },
+  "camera_left": {
+    "name": "Camera",
+    "dictName": "camera_left",
+    "customName": "camera_left",
+    "x": -90,
+    "y": 370,
+    "z": -325,
+    "custom": [
+      64,
+      64
+    ],
+    "rx": 0.142396,
+    "ry": -0.699901,
+    "rz": -0.699901,
+    "a": 2.858701
+  },
+  "camera_right": {
+    "name": "Camera",
+    "dictName": "camera_right",
+    "customName": "camera_right",
+    "x": 90,
+    "y": 370,
+    "z": -325,
+    "custom": [
+      64,
+      64
+    ],
+    "rx": -0.961012,
+    "ry": -0.195520,
+    "rz": 0.195520,
+    "a": 1.610554
+  },
+  "gps": {
+    "name": "GPS",
+    "dictName": "gps",
+    "customName": "gps",
+    "x": 0,
+    "y": 200,
+    "z": 0,
+    "rx": 0.0,
+    "ry": 0.0,
+    "rz": 1.0,
+    "a": 0.0
+  },
+  "inertial_unit": {
+    "name": "InertialUnit",
+    "dictName": "inertial_unit",
+    "customName": "inertial_unit",
+    "x": 0,
+    "y": 200,
+    "z": 0,
+    "rx": 0.57735,
+    "ry": -0.57735,
+    "rz": -0.57735,
+    "a": -2.094395
+  },
+  "colour_sensor": {
+    "name": "Colour sensor",
+    "dictName": "colour_sensor",
+    "customName": "colour_sensor",
+    "x": 0,
+    "y": 130,
+    "z": -365,
+    "rx": 0.0,
+    "ry": 1.0,
+    "rz": 0.0,
+    "a": -1.570796
+  }
+}
